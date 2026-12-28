@@ -116,9 +116,10 @@ authentication or a NetworkPolicy as a substitute for encryption.
 | db.conf.log_line_prefix | string | `"%m [%p] %q[user=%u,db=%d,app=%a] "` |  |
 | db.conf.log_lock_waits | string | `"on"` |  |
 | db.conf.log_min_duration_statement | string | `"1s"` |  |
+| db.conf.log_min_error_statement | string | `"error"` |  |
 | db.conf.log_rotation_age | string | `"1d"` |  |
 | db.conf.log_rotation_size | string | `"100MB"` |  |
-| db.conf.log_statement | string | `"all"` |  |
+| db.conf.log_statement | string | `"ddl"` |  |
 | db.conf.log_temp_files | string | `"100MB"` |  |
 | db.conf.log_timezone | string | `"UTC"` |  |
 | db.conf.log_truncate_on_rotation | string | `"on"` |  |
