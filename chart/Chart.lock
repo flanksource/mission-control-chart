@@ -10,7 +10,7 @@ dependencies:
   version: 1.2.0
 - name: flanksource-ui
   repository: https://flanksource.github.io/charts
-  version: 1.4.366
+  version: 1.4.367
 - name: kratos
   repository: https://k8s.ory.sh/helm/charts
   version: 0.60.1
@@ -23,5 +23,5 @@ dependencies:
 - name: facet
   repository: https://flanksource.github.io/charts
   version: 0.1.83
-digest: sha256:b7a4866cad34c532986080edd90313c0f5e8ca49fd870539059e663231cc986e
-generated: "2026-12-06T05:31:06.963577779Z"
+digest: sha256:6f8837b3310e0030d8f8741d454dda0d93c2f7746878e55a50b5cf9d884d2307
+generated: "2026-12-30T17:02:27.003506901Z"
