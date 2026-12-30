@@ -54,7 +54,7 @@ var _ = Describe("Mission Control - Basic", ginkgo.Ordered, Label("basic"), func
 		Expect(err).NotTo(HaveOccurred(), "Failed to get Mission Control admin password secret")
 		adminPassword := string(adminPasswordSecret.Data["password"])
 		Expect(adminPassword).NotTo(BeEmpty(), "Mission Control admin password should not be empty")
-		logger.Infof(clicky.MustFormat(adminPassword))
+		logger.Infof("%s", clicky.MustFormat(adminPassword))
 
 		Expect(waitForPodReady(ctx, namespace, missionControlSelector, 5*time.Minute)).To(Succeed(), "mission-control pod should become ready")
 		Expect(waitForPodReady(ctx, namespace, "app.kubernetes.io/name=config-db", 5*time.Minute)).To(Succeed(), "config-db pod should become ready")
