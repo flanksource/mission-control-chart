@@ -4,7 +4,7 @@ dependencies:
   version: 0.0.47
 - name: config-db
   repository: https://flanksource.github.io/charts
-  version: 0.0.1479
+  version: 0.0.1482
 - name: canary-checker
   repository: https://flanksource.github.io/charts
   version: 1.2.0
@@ -23,5 +23,5 @@ dependencies:
 - name: facet
   repository: https://flanksource.github.io/charts
   version: 0.1.83
-digest: sha256:b7a4866cad34c532986080edd90313c0f5e8ca49fd870539059e663231cc986e
-generated: "2026-12-06T05:31:06.963577779Z"
+digest: sha256:3f7e302a5fed128a1b9c169a88ca3a98d93f28e97542d1ed9d8304741006244f
+generated: "2026-12-31T06:26:05.7035351Z"
