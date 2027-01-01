@@ -1,12 +1,12 @@
 dependencies:
 - name: config-db
   repository: https://flanksource.github.io/charts
-  version: 0.0.1479
+  version: 0.0.1483
 - name: canary-checker
   repository: https://flanksource.github.io/charts
   version: 1.2.0
 - name: mission-control-watchtower
   repository: https://flanksource.github.io/charts
   version: 0.1.35-beta.6
-digest: sha256:63d32a2ac0b04558d6c546f2cb7f937191aaf130fb908abe3fdad362c7deb9bd
-generated: "2026-11-17T06:28:29.046719025Z"
+digest: sha256:4199bd04056b9791f248eda751a675c34a8803439f95bb034eede03c772030e5
+generated: "2027-01-01T04:55:16.115216274Z"
